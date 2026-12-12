@@ -1,5 +1,7 @@
 # Decreto nº 9.203, de 2017 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Decreto nº 9.203, de 22 de novembro de 2017 (dispõe sobre a política de governança da administração pública federal direta, autárquica e fundacional) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Decreto-9203-2017-Governanca/
